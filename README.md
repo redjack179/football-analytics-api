@@ -1,6 +1,6 @@
 # Football Analytics API
 
-A RESTful Web API for football (soccer) match statistics and performance analytics, built with **FastAPI**, **SQLAlchemy**, and **SQLite**. This project provides comprehensive CRUD operations for teams, players, and matches, along with analytical endpoints for league tables, top scorers, head-to-head comparisons, and season summaries.
+A RESTful Web API for football match statistics and performance analytics, built with **FastAPI**, **SQLAlchemy**, and **SQLite**. This project provides comprehensive CRUD operations for teams, players, and matches, along with analytical endpoints for league tables, top scorers, head-to-head comparisons, and season summaries.
 
 ## Table of Contents
 
